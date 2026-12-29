@@ -13,7 +13,7 @@ A secure employee login and attendance tracking web application built with **Pyt
    ```bash
    pip install -r requirements.txt
    ```
-2. Add your `GEMINI_API_KEY` and `WEBHOOK_URL` in `app.py`.
+2. Add your `GEMINI_API_KEY` in secret.toml in make sure the file in streamlit file  and `WEBHOOK_URL` in `app.py`.
 3. Run the app:
    ```bash
    streamlit run app.py
